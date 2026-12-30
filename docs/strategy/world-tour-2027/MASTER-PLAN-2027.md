@@ -52,3 +52,6 @@ Visa, financement, chevauchements, refus CFP, maturité, confidentialité, confl
 Aucune issue clôturée. Aucun critère réputé satisfait par la seule rédaction. Le calendrier du README est un instantané de travail : la vérification indépendante auprès des organisateurs n'est pas établie par cette consolidation. 
 ### Modèle de preuve et restitution (#10)
 ID événement / issue lab / SHA / URL contribution / résultat mesuré / méthode / responsable / date / statut vérifié / coût approuvé. J+2 : compte rendu et preuves ; J+7 : actions internes et responsables ; J+30 : bilan des suites et écarts. Rapport annuel : objectifs vs résultats prouvés, contributions, compétences, partenariats signés, coûts et revenus encaissés, risques, recommandations 2028. Toute relance externe requiert autorisation.
+
+## Mobilisation Task Force
+Voir [Task Force](TASK-FORCE.md) : 15 postes proposés, 46 h/semaine, recrutement J1–J14 après autorisation, contrôle financier indépendant transverse. [Kit communication](COMMUNICATION-KIT.md). Rattachement aux issues #5–10 sans nouvelles issues ; conserver la cible historique de 20 ingénieurs et distinguer recrutement, participation et mobilité. Le Sprint 0 ne démarre pas automatiquement ; triage CFP urgent séparé.
