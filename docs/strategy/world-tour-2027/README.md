@@ -58,3 +58,6 @@ FOSDEM : radar #25, non revérifié ici. Horaires limites, tarifs, accès distan
 - [Organisation, fiches de poste, RACI, charte et recrutement](TASK-FORCE.md)
 - [Calendrier éditorial et kit communication](COMMUNICATION-KIT.md)
 Suite de la PR #26 fusionnée ; aucune nomination, diffusion ou dépense autorisée.
+
+## Première mission proposée
+[WT-MISSION-001 — KubeCon Readiness & CFP Starter Kit](WT-MISSION-001.md) : sources CNCF vérifiées le 30/12/2026, CFP principal fermé ; modèle réutilisable. Voir les [15 premiers livrables et charges](TASK-FORCE.md#premiers-livrables-et-charges--proposition-30122026). Aucun démarrage.
