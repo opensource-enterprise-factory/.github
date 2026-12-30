@@ -29,3 +29,17 @@
 - C : 6 M sécurisés → une seule mission.
 
 **Ne pas confondre une cible de financement avec un encaissement.** Les valeurs initiales à zéro indiquent *aucun justificatif saisi dans ce registre*, et non une preuve qu'aucun flux n'existe ailleurs.
+
+## Rebaseline 30/12 — ventilation comparative (FCFA, hypothèses)
+| Poste | A | B | C |
+|---|---:|---:|---:|
+| PyTorch | 3200000 | 3200000 | 0 |
+| Corée | 3800000 | 0 | 0 |
+| KubeCon NA | 4000000 | 4000000 | 3200000 |
+| Régional | 2000000 | 1000000 | 400000 |
+| Visas/assurance/inscription | 1500000 | 800000 | 500000 |
+| Coordination | 1500000 | 700000 | 400000 |
+| Technique/restitution | 1000000 | 800000 | 700000 |
+| Réserve | 3000000 | 1500000 | 800000 |
+| Total | 20000000 | 12000000 | 6000000 |
+A : trois missions ; B : PyTorch et KubeCon ; C : KubeCon seule si devis compatible, sinon distance. Aucun déplacement additionnel financé implicitement. Vérifier absence de double comptage entre mission et frais transversaux. Financement cible A historique 9/5/4/2 M (sponsors/prestations/mandats/bourses) ; B proposé 5/3/3/1 M ; C 2/2/1/1 M. Aucun devis ni encaissement vérifié. En dessous de 6 M sécurisés : couverture distante à coût approuvé uniquement. Gate #9 : devis datés, coût complet, trésorerie encaissée, autorisations, annulation, visa, preuve technique, validation comité. Pas de dépense ni contact.
