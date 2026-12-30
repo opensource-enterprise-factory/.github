@@ -28,3 +28,28 @@
 6. Les feuilles de suivi sont des modèles modifiables, pas des preuves de réservation ou de soumission.
 
 **Rituel :** revue mensuelle jusqu'à juin 2027, bimensuelle de juillet à septembre, hebdomadaire pendant octobre–novembre 2027. Cadences proposées.
+
+## Rebaseline — 30/12/2026
+[Master Plan et Sprint 0](MASTER-PLAN-2027.md). Calendrier vérifié le 30/12 sur [Linux Foundation](https://events.linuxfoundation.org/about/calendar/) : dates/lieux annoncés, non réservés.
+| Candidat | Date / lieu | CFP affiché | Mode proposé |
+|---|---|---|---|
+| EVT-001 PyTorch | 6–7 oct., San José | à venir | A conditionnel |
+| EVT-002 OSS Korea | 14–15 oct., Séoul | à venir | A conditionnel |
+| EVT-003 AGNTSummit NYC | 1–2 nov., New York | à venir | B/C |
+| EVT-004 KubeCon NA | 8–11 nov., Nouvelle-Orléans | à venir | A conditionnel |
+| Finance Forum Toronto | 8 avr., Toronto | à venir | C |
+| Finance Forum London | 29 juin, Londres | à venir | B/C |
+| AGNTSummit Nairobi | 17–18 nov., Nairobi | à venir | B/C prioritaire Afrique |
+| OpenShellCon | 15 mars, Barcelone | 4 janv. | C |
+| OpenSearchCon | 7–8 avr., Berlin | 4 janv. | C |
+| KubeCon Europe | 15–18 mars, Barcelone | fermé | C |
+| PyTorch Europe | 8–9 avr., Amsterdam | fermé | C |
+| HPSF | 12–16 avr., Montréal | 17 janv. | C |
+| Confidential Computing Summit | 19–20 avr., San Francisco | 25 janv. | C |
+| AGNTCon + MCPCon | 28–29 avr., San Francisco | 18 janv. | C |
+| OSS Summit NA / Embedded | 17–19 mai, Vancouver | 2 fév. calendrier ; discordance Embedded signalée #25 | C |
+| x402 Payload | 8–9 fév., San Francisco | aucun CFP | C |
+| Open Nexus China | 12–13 mai, Shanghai | 10 janv. | C |
+| Open Source Summit Europe | 20–22 sept., Glasgow | à venir | C |
+| Open Compliance Summit | 9–10 déc., Tokyo | à venir | C |
+FOSDEM : radar #25, non revérifié ici. Horaires limites, tarifs, accès distant, bourses, visas et inscription non vérifiés indépendamment ; contrôler pages dédiées avant décision. CFP urgents à trier immédiatement. Les dates du calendrier organisateur peuvent changer. PR #25 reste source de travail pour EVENTS/CFP ; ne pas fusionner automatiquement. Cette section est un instantané d'audit, pas un deuxième registre opérationnel ; transférer les compléments uniques vers EVENTS après arbitrage #25.
