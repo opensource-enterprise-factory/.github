@@ -19,3 +19,16 @@
 - Plan de remplacement (délégué / distance).
 
 **A/B/C :** A = présence prioritaire du responsable, B = délégation, C = couverture à distance.
+
+## Radar complémentaire du 29/12/2026 — revérifié le 30/12
+Source commune : [calendrier officiel Linux Foundation](https://events.linuxfoundation.org/about/calendar/). Ces événements complètent le programme octobre–novembre sans modifier ses missions ou son budget.
+| Événement / source | Pays, dates | CFP / inscription | Priorité |
+|---|---|---|---|
+| [OpenShellCon](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/openshellcon/) | Espagne, Barcelone 15/03 | 04/01/2027 ; accès All-Access KubeCon, tarif non revérifié | P1 |
+| [OpenSearchCon](https://events.linuxfoundation.org/opensearchcon-europe/program/cfp/) | Allemagne, Berlin 07–08/04 | 04/01 à 23h59 CET ; pass intervenants acceptés gratuit | P1 |
+| PyTorch Europe | Pays-Bas, Amsterdam 08–09/04 | calendrier général affiche fermé ; ne pas présumer ouverture | P2 |
+| HPSF | Canada, Montréal 12–16/04 | 17/01 ; tarif non revérifié | P2 |
+| Confidential Computing Summit | USA, San Francisco 19–20/04 | 25/01 ; tarif non revérifié | P2 |
+| AGNTCon + MCPCon | USA, San Francisco 28–29/04 | 18/01 ; tarif non revérifié | P1 |
+| Embedded OSS Summit / OSS Summit North America | Canada, Vancouver 17–19/05 | calendrier : 02/02 ; pour Embedded retenir 01/02 par prudence en attente de vérification page dédiée | P2 |
+Aucun déplacement réservé ; mode C couverture à distance par défaut, délégation ou présence conditionnée au budget et aux preuves. [CFP](CFP.md).
