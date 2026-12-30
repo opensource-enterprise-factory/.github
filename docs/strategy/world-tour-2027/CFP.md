@@ -17,3 +17,5 @@
 - Décision interne avant échéance : vérifier formulaire, rédiger abstracts uniquement avec preuves obtenues, relecture technique et GO/NO-GO. Statut : idée, intervenants à désigner ; aucune soumission, réservation, financement ou modification des budgets.
 
 - CFP-005 (30/12/2026) : [dossier de préparation](CFP-005.md), audit ciblé des Labs existants, abstracts FR/EN, architecture et recette proposées, charges et planning conditionnels. Aucun résultat intégré ni soumission. La page CFP dédiée Vancouver prévaut sur le calendrier pour la date locale ; vérifier fuseau avant décision.
+
+- CFP-005 : [Speaker & Demonstration Book](CFP-005-SPEAKER-BOOK.md) — projet de préparation, 10 diapositives FR/EN, recette D1–D6 NOT_RUN au niveau intégré ; 92 h conditionnelles, aucun speaker nommé, aucune soumission.
