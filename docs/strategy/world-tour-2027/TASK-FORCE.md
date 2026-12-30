@@ -48,3 +48,24 @@ Nom/prénom ; pays de résidence ; identifiant GitHub ; contact privé ; rôle p
 Contributions 25 (PR/livrables), expertise 25 (démo/recette), adéquation événement 20 (agenda et objectifs), représentation 15 (simulation), anglais/communication 10 (adapté à langue événement), restitution 5 (plan). Chaque critère noté 0–5 puis multiplié par poids/5 ; deux évaluateurs, moyenne, seuil proposé 70 ; départage adéquation puis contributions, décision motivée et recours privé. Gate distinct obligatoire : mandat, financement encaissé, devis, autorisations, formalités, assurance, annulation, disponibilité, plan de secours. Aucun voyage garanti ; B/C alternatives. Ne pas publier scores nominatifs.
 ## Kickoff et suivi
 45 min : vision 5, rôles 10, backlog #5–10 10, règles 10, risques et prochaines actions 10. Gate : comité, consentement, accès, charge et critères validés ; aucun démarrage automatique. Revue hebdomadaire NAWA : fait/preuve, prochain livrable, blocage, charge. Rattacher tâches aux issues existantes, pas de doublon. [Kit communication](COMMUNICATION-KIT.md).
+
+## Premiers livrables et charges — proposition 30/12/2026
+Complément aux fiches ci-dessus ; charges de réalisation indicatives, non cumulables avec la disponibilité hebdomadaire comme s'il s'agissait d'heures supplémentaires. Démarrage après validation.
+| Poste | Premier livrable | h/semaine | Charge initiale h | Issue | Critère |
+|---|---|---:|---:|---|---|
+| WT-01 | Charte et arbitrages | 2 | 4 | #5 | RACI et délégations soumis au comité |
+| WT-02 | Planning opérationnel | 5 | 5 | #5 | jalons, dépendances, risques |
+| WT-03 | Calendrier éditorial | 3 | 3 | #10 | dates, canaux, validation |
+| WT-04 | Article initial | 3 | 3 | #10 | brouillon sourcé FR |
+| WT-05 | Kit graphique | 3 | 6 | #10 | formats et droits vérifiés |
+| WT-06 | Calendrier conférences | 3 | 6 | #6 | sources et échéances |
+| WT-07 | Guide mobilité | 3 | 3 | #9 | devis et gate no-go |
+| WT-08 | Qualification sponsors prioritaires | 3 | 6 | #7 | registre existant sans contact |
+| WT-09 | Cartographie fondations | 3 | 3 | #7 | sources et pertinence |
+| WT-10 | Catalogue Labs démontrables | 4 | 8 | #10 | liens, critères de recette |
+| WT-11 | Kit KubeCon et CFP | 4 | 12 | #6 #8 #10 | L01–05 et revue |
+| WT-12 | Registre CFP prioritaires | 3 | 3 | #8 | statuts et dates sourcés |
+| WT-13 | Guide speakers | 3 | 3 | #8 | répétition et feedback |
+| WT-14 | Tableau indicateurs | 2 | 4 | #10 | définitions et preuves |
+| WT-15 | Checklist qualité | 2 | 2 | #10 | critères et revue indépendante |
+Total disponibilité 46h/semaine ; charge initiale 71h. WT-11 : [mission proposée](WT-MISSION-001.md), Jason Eraste (@Jeraste2k1) sous réserve d'acceptation et gate #5 ; aucune nomination effective. Aucun autre poste affecté.
