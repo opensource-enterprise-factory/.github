@@ -53,3 +53,8 @@
 | Open Source Summit Europe | 20–22 sept., Glasgow | à venir | C |
 | Open Compliance Summit | 9–10 déc., Tokyo | à venir | C |
 FOSDEM : radar #25, non revérifié ici. Horaires limites, tarifs, accès distant, bourses, visas et inscription non vérifiés indépendamment ; contrôler pages dédiées avant décision. CFP urgents à trier immédiatement. Les dates du calendrier organisateur peuvent changer. PR #25 reste source de travail pour EVENTS/CFP ; ne pas fusionner automatiquement. Cette section est un instantané d'audit, pas un deuxième registre opérationnel ; transférer les compléments uniques vers EVENTS après arbitrage #25.
+
+## Task Force — proposition
+- [Organisation, fiches de poste, RACI, charte et recrutement](TASK-FORCE.md)
+- [Calendrier éditorial et kit communication](COMMUNICATION-KIT.md)
+Suite de la PR #26 fusionnée ; aucune nomination, diffusion ou dépense autorisée.
