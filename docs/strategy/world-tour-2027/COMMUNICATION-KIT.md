@@ -31,3 +31,6 @@ Avant : [événement, source officielle, date] ; [statut exact : veille/candidat
 0–5s titre ; 5–15s mission OSEF ; 15–30s exemples de labs vérifiés (captures autorisées) ; 30–40s appel interne ou lien approuvé ; fin signature. Voix FR/EN, sous-titres, musique autorisée, aucune image de conférence laissant croire à une présence non réalisée.
 ## Indicateurs
 Contenus approuvés/publiés distincts, clics et portée selon statistiques natives, candidatures qualifiées (agrégées), contributions liées, corrections, restitutions. Revue mensuelle #10 ; aucune métrique inventée, pas de données personnelles publiques.
+
+### Complément appel interne — premiers livrables
+Avant de candidater, consulter les [15 postes, premiers livrables et charges](TASK-FORCE.md). Participation distante possible ; disponibilité indicative 2 à 5 h/semaine selon rôle, à convenir. Exemple de mission : [kit KubeCon et CFP](WT-MISSION-001.md). Programme permanent : https://github.com/opensource-enterprise-factory/.github/blob/main/docs/strategy/world-tour-2027/README.md . Aucun envoi effectué.
