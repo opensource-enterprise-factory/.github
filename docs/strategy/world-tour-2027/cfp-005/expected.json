@@ -1,0 +1,40 @@
+{
+  "description": "Proposed synthetic fixture expectations, not measured results. D2 equal ledger hashes; D6 finite nonnegative duration checked separately.",
+  "cases": {
+    "D1": {
+      "payment_status": "SUCCESS",
+      "event_id": "E-001",
+      "currency": "XOF",
+      "debit_minor": 1000,
+      "credit_minor": 1000,
+      "accounting_effects": 1
+    },
+    "D2": {
+      "event_id": "E-001",
+      "accounting_effects_before": 1,
+      "accounting_effects_after": 1
+    },
+    "D3": {
+      "payment_status": [
+        "PENDING",
+        "REJECTED"
+      ],
+      "unexplained_debit_minor": 0,
+      "trace_explicit": true
+    },
+    "D4": {
+      "alert_case": "ALRT",
+      "no_alert_case": "NALT",
+      "human_review_recorded": true
+    },
+    "D5": {
+      "discrepancy_minor": 100,
+      "flagged": true,
+      "clean_baseline_flagged": false
+    },
+    "D6": {
+      "invalid_workload_rejected": true,
+      "restore_verified": true
+    }
+  }
+}
