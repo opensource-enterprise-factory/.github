@@ -10,3 +10,8 @@
 | CFP-006 | Securing Agentic AI Infrastructure with Open Standards | À cibler | À désigner | Non publiée / non vérifiée | Idée | À compléter | Lab sécurité reproductible |
 
 **Workflow :** idée → preuves techniques → revue → soumis (avec accusé) → accepté/refusé (notification) → présenté (preuve). Ne jamais faire passer une idée pour une candidature.
+
+## Qualification complémentaire des idées existantes (29/12/2026, revérification 30/12)
+- CFP-006 : OpenShellCon, 4 janvier, [page organisateur](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/openshellcon/). Sujet proposé : Securing Self-Hosted AI Agents for Regulated Financial Institutions in Africa ; preuve Lab OSEF #188, test RBAC/rétention sur données synthétiques. Alternative AGNTCon + MCPCon, 18 janvier, [calendrier](https://events.linuxfoundation.org/about/calendar/).
+- CFP-003 : OpenSearchCon Europe, 4 janvier 23h59 CET, [CFP officiel](https://events.linuxfoundation.org/opensearchcon-europe/program/cfp/). Sujet proposé : Building Sovereign Observability Platforms in Francophone Africa ; preuves de supervision et contraintes mesurées OSEF. Pas de résultats présumés.
+- Décision interne avant échéance : vérifier formulaire, rédiger abstracts uniquement avec preuves obtenues, relecture technique et GO/NO-GO. Statut : idée, intervenants à désigner ; aucune soumission, réservation, financement ou modification des budgets.
