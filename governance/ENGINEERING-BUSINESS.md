@@ -1,0 +1,9 @@
+# Gouvernance technique et commerciale — projet
+## Quatre dimensions
+OSEF construit : architecture, labs, sprints, GitOps, tests. OSEF présente : démonstrations, meetups, livres blancs, portail et preuves. OSEF vend : catalogue, prix, qualification, propositions, contrats et SLA. OSEF conseille : diagnostic, stratégie, architecture, normes et conformité.
+## Maturité
+G0 Exploration : veille, licences, opportunité ; G1 Sandbox : preuve de concept ; G2 Incubation : architecture, équipe, sprints, démonstrateur ; G3 Production Ready : tests, sécurité, documentation, restauration, résilience ; G4 Commercial Ready : prix, contrat, SLA, capacité de livraison ; G5 Enterprise Managed : exploitation, support, amélioration. Chaque passage exige preuves et décision documentée. Aucun label CNCF revendiqué.
+## Standards
+PR-only, branches protégées, ADR, tests et revue indépendante, secrets et vulnérabilités, MFA et moindre privilège, documentation versionnée, IaC, inventaire licences, SBOM, supervision, sauvegarde/restauration, contribution upstream, réversibilité. Dérogations motivées, limitées et approuvées.
+## Finance et propriété intellectuelle
+Politiques à formaliser : contributions, partage de revenus, rémunération, commissions, frais, investissements, propriété intellectuelle, sponsoring, partenariats, conflits d'intérêts. Accord écrit avant mission commerciale ; aucun taux de redistribution fixé sans étude juridique, fiscale et économique. Vérifier licences et droits avant redistribution, distinguer code upstream et livrables clients, protéger les secrets. Aucun contrat signé ni offre approuvée par ce projet.
